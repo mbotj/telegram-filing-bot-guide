@@ -1,10 +1,16 @@
-# Telegram 报备机器人 · 操作指南
+# Telegram 报备机器人 · 订单登记、额度核对与双方确认
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 按群管理报备额度、人员和订单，通过预览发布、客户确认及双方完成或取消记录业务进度；额度只记账，不托管或转移资金。
 
 [产品官网](https://krgbot.com/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 订单显示待确认，怎样核查
+
+1. 先用订单编号找到原记录。核对群编号、币种、项目、金额和到期时间，避免把同一客户的两笔订单混在一起。
+2. 对照客户的 Telegram 数字 ID，不能只看昵称或用户名。再分别查看客户确认、双方完成或取消的记录。
+3. 状态还没更新时，保留原编号并重新读取。报备记录用于跟踪进度，不能当作收款凭证。
 
 ## 如何排查报备双方看到的内容不一致？
 
