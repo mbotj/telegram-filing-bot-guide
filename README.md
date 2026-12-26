@@ -20,6 +20,12 @@
 
 [查看首次配置和排查步骤](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/guides/telegram-order-tracking-bot.md)
 
+## 报备机器人怎么排查订单号相同但状态不同？
+
+先确认双方查看的是同一机器人和同一报备群，再重新打开原订单。把旧通知时间和当前详情分开记录，按当前详情核对客户、金额和状态，避免用旧截图重复发起报备。
+
+[客户核对订单](https://krgbot.com/bots/filing/guide#filing-verify) · [导出记录与复核额度](https://krgbot.com/bots/filing/guide#filing-export)
+
 ## 功能介绍
 
 - 群资料与额度：设置群编号、币种、结算方式、额度和启停，查看已占用与可用额度。
