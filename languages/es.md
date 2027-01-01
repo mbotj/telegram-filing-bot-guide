@@ -4,7 +4,7 @@
 
 Gestionar los límites de informes, personal y pedidos por grupo. Obtenga una vista previa y publique informes, obtenga la confirmación del cliente y realice un seguimiento de la finalización o cancelación por ambas partes. Los límites son solo registros contables. No se retienen ni se transfieren fondos.
 
-[Página del producto](https://krgbot.com/intl/es/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_es) · [@KRGBOT](https://t.me/KRGBOT) · [Todos los bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/es.md)
+[Página del producto](https://krgbot.com/intl/es/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_es) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Todos los bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/es.md)
 
 ## Funciones
 

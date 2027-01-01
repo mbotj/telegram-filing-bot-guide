@@ -4,7 +4,7 @@
 
 إدارة حدود الإبلاغ، والموظفين والأوامر حسب المجموعة. استعراض ونشر التقارير، والحصول على تأكيد العميل وتتبع الإنجاز أو الإلغاء من قبل الطرفين. والحدود هي سجلات محاسبية فقط. ولا تحتفظ بأي أموال أو تنقلها.
 
-[صفحة المنتج](https://krgbot.com/intl/ar/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ar) · [@KRGBOT](https://t.me/KRGBOT) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
+[صفحة المنتج](https://krgbot.com/intl/ar/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ar) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
 
 ## الميزات
 

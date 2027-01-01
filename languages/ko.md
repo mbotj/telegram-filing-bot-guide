@@ -4,7 +4,7 @@
 
 그룹별로 보고 한도, 직원 및 주문을 관리합니다. 보고서를 미리보고 게시하고, 고객 확인을 받고, 양 당사자의 완료 또는 취소를 추적합니다. 한계는 회계 기록 만입니다. 자금이 보유되거나 이전되지 않습니다.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ko) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ko) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

@@ -4,7 +4,7 @@
 
 Manage reporting limits, staff and orders by group. Preview and publish reports, obtain customer confirmation and track completion or cancellation by both parties. Limits are accounting records only. No funds are held or transferred.
 
-[Product page](https://krgbot.com/intl/en/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_en) · [@KRGBOT](https://t.me/KRGBOT) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
+[Product page](https://krgbot.com/intl/en/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_en) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [All bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.en.md)
 
 ## Features
 

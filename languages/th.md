@@ -4,7 +4,7 @@
 
 จัดการขอบเขตการรายงาน บุคลากร และคำสั่งโดยกลุ่ม แสดงตัวอย่างและเผยแพร่รายงาน ได้รับการยืนยันจากลูกค้า และติดตามการเสร็จสิ้นหรือยกเลิกโดยทั้งสองฝ่าย จำกัดเฉพาะบันทึกบัญชีเท่านั้น ไม่มีเงินฝากหรือเงินฝากที่ถูกโอนย้าย
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_th) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 

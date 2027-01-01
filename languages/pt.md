@@ -4,7 +4,7 @@
 
 Gerencie limites de relatórios, funcionários e pedidos por grupo. Visualize e publique relatórios, obtenha a confirmação do cliente e acompanhe a conclusão ou o cancelamento por ambas as partes. Os limites são apenas registros contábeis. Nenhum fundo é retido ou transferido.
 
-[Página do produto](https://krgbot.com/intl/pt/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_pt) · [@KRGBOT](https://t.me/KRGBOT) · [Todos os bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/pt.md)
+[Página do produto](https://krgbot.com/intl/pt/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_pt) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Todos os bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/pt.md)
 
 ## Funcionalidades
 

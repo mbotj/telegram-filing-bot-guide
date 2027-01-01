@@ -4,7 +4,7 @@
 
 Quản lý giới hạn báo cáo, nhân viên và đơn hàng theo nhóm. Xem trước và công bố báo cáo, nhận xác nhận khách hàng và theo dõi hoàn thành hoặc hủy bỏ bởi cả hai bên. Giới hạn chỉ là hồ sơ kế toán. Không có tiền được giữ hay chuyển.
 
-[Trang sản phẩm](https://krgbot.com/intl/vi/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_vi) · [@KRGBOT](https://t.me/KRGBOT) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
+[Trang sản phẩm](https://krgbot.com/intl/vi/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_vi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
 
 ## Tính năng
 

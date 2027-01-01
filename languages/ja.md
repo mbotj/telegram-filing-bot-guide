@@ -4,7 +4,7 @@
 
 グループごとに報告制限、スタッフ、注文を管理します。また，顧客の確認を得て，両者による完了・キャンセルを追跡する。限界は会計記録のみです。資金は保有されず、移動されない。
 
-[製品ページ](https://krgbot.com/intl/ja/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ja) · [@KRGBOT](https://t.me/KRGBOT) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
+[製品ページ](https://krgbot.com/intl/ja/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ja) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
 
 ## 主な機能
 

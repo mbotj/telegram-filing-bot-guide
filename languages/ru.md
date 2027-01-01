@@ -4,7 +4,7 @@
 
 Управление лимитами отчетности, персоналом и заказами по группам. Предварительный просмотр и публикация отчетов, получение подтверждения от клиента и отслеживание завершения или отмены обеими сторонами. Пределы являются только бухгалтерскими записями. Никаких средств не удерживается и не переводится.
 
-[Страница продукта](https://krgbot.com/intl/ru/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ru) · [@KRGBOT](https://t.me/KRGBOT) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
+[Страница продукта](https://krgbot.com/intl/ru/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_ru) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Все боты](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ru.md)
 
 ## Возможности
 

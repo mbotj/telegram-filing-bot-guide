@@ -4,7 +4,7 @@
 
 按群管理報備額度、人員和訂單，通過預覽發佈、客戶確認及雙方完成或取消記錄業務進度；額度只記賬，不託管或轉移資金。
 
-[產品網頁](https://krgbot.com/intl/zh-HK/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_zh-HK) · [@KRGBOT](https://t.me/KRGBOT) · [機械人總目錄](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-HK.md)
+[產品網頁](https://krgbot.com/intl/zh-HK/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_zh-HK) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機械人總目錄](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-HK.md)
 
 ## 功能介紹
 

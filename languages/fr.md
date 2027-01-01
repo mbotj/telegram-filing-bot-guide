@@ -4,7 +4,7 @@
 
 Gérer les limites de reporting, le personnel et les commandes par groupe. Prévisualisez et publiez des rapports, obtenez la confirmation du client et suivez l'achèvement ou l'annulation par les deux parties. Les limites sont des enregistrements comptables seulement. Aucun fonds n'est détenu ou transféré.
 
-[Page du produit](https://krgbot.com/intl/fr/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_fr) · [@KRGBOT](https://t.me/KRGBOT) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
+[Page du produit](https://krgbot.com/intl/fr/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_fr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
 
 ## Fonctionnalités
 

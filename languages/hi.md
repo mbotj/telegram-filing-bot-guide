@@ -4,7 +4,7 @@
 
 समूह द्वारा रिपोर्टिंग सीमाओं, कर्मचारियों और आदेशों का प्रबंधन करें। रिपोर्टों का पूर्वावलोकन और प्रकाशन, ग्राहक पुष्टि प्राप्त करें और दोनों पक्षों द्वारा पूर्णता या रद्द को ट्रैक करें। सीमा का इस्तेमाल सिर्फ़ हिसाब रखने के लिए होता है। कोई भी धन नहीं रखा या स्थानांतरित किया जाता है।
 
-[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_hi) · [@KRGBOT](https://t.me/KRGBOT) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
+[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_hi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
 
 ## सुविधाएँ
 

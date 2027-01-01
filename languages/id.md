@@ -4,7 +4,7 @@
 
 Mengurus batas laporan, staf dan pesanan oleh kelompok. Pra-lihat dan terbitkan laporan, mendapatkan konfirmasi pelanggan dan melacak penyelesaian atau pembatalan oleh kedua belah pihak. Batas hanyalah catatan akuntansi. Tidak ada dana yang dipegang atau dipindahkan.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_id) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/filing?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=filing_id) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 
